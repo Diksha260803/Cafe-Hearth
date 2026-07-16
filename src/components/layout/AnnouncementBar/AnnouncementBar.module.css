@@ -1,0 +1,14 @@
+.bar {
+  background: var(--color-deep-coffee);
+  color: var(--color-soft-white);
+  padding: 0.65rem 0;
+  font-size: 0.92rem;
+}
+
+.inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  opacity: 0.94;
+}

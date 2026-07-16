@@ -1,0 +1,11 @@
+.filters {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.filters label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}

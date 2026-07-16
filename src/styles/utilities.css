@@ -1,0 +1,44 @@
+.skipLink {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 1000;
+  background: var(--color-deep-coffee);
+  color: var(--color-soft-white);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+}
+
+.skipLink:focus {
+  top: 1rem;
+}
+
+.section {
+  padding: clamp(4.5rem, 7vw, 7rem) 0;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--font-size-xs);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-caramel);
+  font-weight: 800;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 2.25rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.45;
+}
+
+.cardSurface {
+  background: rgba(255, 253, 249, 0.92);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}

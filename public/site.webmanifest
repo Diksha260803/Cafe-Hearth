@@ -1,0 +1,15 @@
+{
+  "name": "Hearth Cafe",
+  "short_name": "Hearth",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFDF9",
+  "theme_color": "#3B2A23",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

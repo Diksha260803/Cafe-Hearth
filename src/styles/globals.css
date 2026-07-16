@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap");
+@import "./variables.css";
+@import "./reset.css";
+@import "./typography.css";
+@import "./utilities.css";
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(199, 134, 79, 0.08), transparent 24%),
+    radial-gradient(circle at 85% 10%, rgba(104, 112, 90, 0.05), transparent 18%),
+    linear-gradient(180deg, #fffdf9 0%, #f8f3ec 52%, #f7f1e8 100%);
+}
+
+#root {
+  isolation: isolate;
+}
+
+main {
+  min-height: 100vh;
+}
+
+section {
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(255, 253, 249, 0.76), rgba(255, 253, 249, 0.76)),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0,
+      transparent 79px,
+      rgba(199, 134, 79, 0.025) 79px,
+      rgba(199, 134, 79, 0.025) 80px
+    );
+  opacity: 0.32;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(199, 134, 79, 0.55);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(199, 134, 79, 0.22);
+}

@@ -1,0 +1,11 @@
+.header {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2.4rem;
+}
+
+.header p {
+  color: rgba(41, 36, 33, 0.82);
+  font-size: var(--font-size-lg);
+  max-width: 44rem;
+}

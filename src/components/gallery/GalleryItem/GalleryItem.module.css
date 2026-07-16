@@ -1,0 +1,26 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  min-height: 15rem;
+  cursor: pointer;
+  border: 1px solid rgba(222, 210, 196, 0.76);
+  background: rgba(255, 253, 249, 0.9);
+  box-shadow: var(--shadow-sm);
+}
+
+.overlay {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 1.15rem;
+  color: var(--color-soft-white);
+  background: linear-gradient(180deg, transparent, rgba(37, 26, 22, 0.9));
+}
+
+.overlay h3 {
+  color: var(--color-soft-white);
+}
+
+.overlay span {
+  opacity: 0.85;
+}

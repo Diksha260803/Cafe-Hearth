@@ -1,0 +1,28 @@
+.hero {
+  padding: 8rem 0 4.5rem;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(199, 134, 79, 0.16), transparent 18%),
+    linear-gradient(135deg, rgba(37, 26, 22, 0.95), rgba(59, 42, 35, 0.78));
+  color: var(--color-soft-white);
+}
+
+.hero h1, .hero p {
+  color: inherit;
+}
+
+.hero h1 {
+  max-width: 14ch;
+}
+
+.hero p {
+  margin-top: 1.15rem;
+  max-width: 42rem;
+  font-size: var(--font-size-lg);
+  opacity: 0.88;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 7rem 0 3.5rem;
+  }
+}

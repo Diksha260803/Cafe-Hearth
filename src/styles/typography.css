@@ -1,0 +1,21 @@
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--color-charcoal);
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--color-espresso);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+h1 { font-size: var(--font-size-2xl); }
+h2 { font-size: clamp(1.8rem, 1.55rem + 1.2vw, 2.7rem); }
+h3 { font-size: clamp(1.22rem, 1.1rem + 0.5vw, 1.58rem); }
+p {
+  max-width: 66ch;
+  color: rgba(41, 36, 33, 0.84);
+}

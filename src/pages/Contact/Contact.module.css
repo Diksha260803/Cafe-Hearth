@@ -1,0 +1,57 @@
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.stack {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  padding: 1.6rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(222, 210, 196, 0.78);
+  background: rgba(255, 253, 249, 0.94);
+  box-shadow: var(--shadow-sm);
+}
+
+.map {
+  margin-top: 1rem;
+  min-height: 14rem;
+  border-radius: var(--radius-md);
+  display: grid;
+  place-items: center;
+  border: 1px dashed rgba(199, 134, 79, 0.28);
+  text-align: center;
+  padding: 1rem;
+  background:
+    linear-gradient(180deg, rgba(255, 253, 249, 0.95), rgba(247, 241, 232, 0.9)),
+    radial-gradient(circle at 50% 50%, rgba(199, 134, 79, 0.08), transparent 40%);
+}
+
+.faq {
+  display: grid;
+  gap: 1rem;
+}
+
+.faq div {
+  padding-top: 0.4rem;
+}
+
+.faq strong {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+}
+
+@media (min-width: 980px) {
+  .grid {
+    grid-template-columns: 0.82fr 1.18fr;
+  }
+
+  .grid > :first-child {
+    position: sticky;
+    top: 7.5rem;
+  }
+}

@@ -1,0 +1,32 @@
+.form {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.row {
+  display: grid;
+  gap: 1rem;
+}
+
+.status {
+  min-height: 1.5rem;
+  font-size: var(--font-size-sm);
+}
+
+.success {
+  color: var(--color-success);
+}
+
+.submit {
+  justify-self: start;
+}
+
+.form button[type="submit"] {
+  min-width: 10rem;
+}
+
+@media (min-width: 720px) {
+  .row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,88 @@
+.layout {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.content {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.intro {
+  max-width: 36rem;
+}
+
+.detailsCard {
+  display: grid;
+  gap: 1rem;
+  padding: 1.55rem;
+  border-radius: 20px;
+  border: 1px solid rgba(222, 210, 196, 0.82);
+  background: rgba(255, 253, 249, 0.96);
+  box-shadow: var(--shadow-sm);
+}
+
+.detailRows {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.detailRow {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+}
+
+.detailRow svg {
+  flex: none;
+  color: var(--color-caramel);
+  margin-top: 0.12rem;
+}
+
+.detailRow a {
+  color: inherit;
+}
+
+.mapCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid rgba(222, 210, 196, 0.82);
+  background: rgba(255, 253, 249, 0.96);
+  box-shadow: var(--shadow-md);
+  min-height: 20rem;
+}
+
+.map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 20rem;
+  border: 0;
+}
+
+.mapAction {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .mapCard,
+  .map {
+    min-height: 26.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    grid-template-columns: minmax(0, 0.44fr) minmax(0, 0.56fr);
+    gap: 2rem;
+  }
+
+  .mapCard,
+  .map {
+    min-height: 32.5rem;
+  }
+}
